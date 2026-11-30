@@ -81,12 +81,12 @@ func Execute(version string) {
 }
 
 // run is the gem-summary entry point. End-to-end flow:
-//   1. Read input from FILE (or stdin if FILE is "-" / omitted).
-//   2. Load config from TOML + env + flags.
-//   3. Build a Vertex AI client.
-//   4. Hand off to internal/summarizer.
-//   5. Emit summary to stdout (or JSON if --json), progress to
-//      stderr (unless --quiet).
+//  1. Read input from FILE (or stdin if FILE is "-" / omitted).
+//  2. Load config from TOML + env + flags.
+//  3. Build a Vertex AI client.
+//  4. Hand off to internal/summarizer.
+//  5. Emit summary to stdout (or JSON if --json), progress to
+//     stderr (unless --quiet).
 //
 // Returning errors from RunE makes cobra emit them on stderr
 // and exit non-zero; the CLI wrapper in main.go converts that

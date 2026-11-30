@@ -13,11 +13,11 @@ import (
 // Heuristic: max of two cheap estimators —
 //
 //   - chars / 4   : conservative for English-heavy text
-//                   (close to the OpenAI tokenizer rule of
-//                   thumb; underestimates CJK by ~3-5x because
-//                   CJK characters average 1 token each).
+//     (close to the OpenAI tokenizer rule of
+//     thumb; underestimates CJK by ~3-5x because
+//     CJK characters average 1 token each).
 //   - words * 1.3 : closer to truth for natural-language English
-//                   when words are space-separated.
+//     when words are space-separated.
 //
 // Taking the max biases toward over-estimation, which is the
 // correct direction for a chunking threshold: an extra

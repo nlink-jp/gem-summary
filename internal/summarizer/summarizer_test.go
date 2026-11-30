@@ -333,8 +333,8 @@ func TestSummarize_SingleChunkFallsThroughToSingleCall(t *testing.T) {
 	}
 	res, err := Summarize(context.Background(), fc, doc, Options{
 		Style:          StyleMedium,
-		MaxInputTokens: 3,           // tiny cap forces chunked entry
-		ChunkSize:      10_000_000,  // but chunks are huge → 1 chunk
+		MaxInputTokens: 3,          // tiny cap forces chunked entry
+		ChunkSize:      10_000_000, // but chunks are huge → 1 chunk
 	})
 	if err != nil {
 		t.Fatalf("Summarize: %v", err)
