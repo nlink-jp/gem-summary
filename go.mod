@@ -1,6 +1,6 @@
 module github.com/nlink-jp/gem-summary
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/nlink-jp/nlk v0.5.2
